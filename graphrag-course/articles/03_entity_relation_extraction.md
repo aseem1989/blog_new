@@ -41,15 +41,15 @@ Structured outputs catch malformed data and unsupported enum values before graph
 
 Every extracted relation should include a supporting evidence span and source chunk ID. For example:
 
-`Arvind Mehta -FOUNDED-> Xpark India`
+`Morgan Reed -FOUNDED-> Northstar Group`
 
-Evidence: "Arvind Mehta founded Xpark India."
+Evidence: "Morgan Reed founded Northstar Group."
 
 The evidence is essential for auditing, conflict resolution and human review.
 
 ## 4. Deduplication and entity resolution
 
-The same company may appear as "Xpark India", "Xpark" or "Xpark India Pvt Ltd". A basic key based on normalized name and type is useful, but production entity resolution needs aliases, context, external identifiers and ambiguity handling.
+The same company may appear as "Northstar Group", "Northstar" or "Northstar Group Pvt Ltd". A basic key based on normalized name and type is useful, but production entity resolution needs aliases, context, external identifiers and ambiguity handling.
 
 Do not merge two people simply because they share a name.
 
