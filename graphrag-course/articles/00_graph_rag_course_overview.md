@@ -10,12 +10,12 @@ This course builds a practical hybrid GraphRAG system using Python, Pydantic, Ne
 
 A knowledge assistant that can answer questions such as:
 
-"Who leads the e-commerce subsidiary of the company founded by Arvind Mehta?"
+"Who leads the e-commerce subsidiary of the company founded by Morgan Reed?"
 
 To answer, the system must connect:
-- Arvind Mehta —FOUNDED→ Xpark India
-- ShopFlow —SUBSIDIARY_OF→ Xpark India
-- Rahul Kumar —CEO_OF→ ShopFlow
+- Morgan Reed —FOUNDED→ Northstar Group
+- MarketHub —SUBSIDIARY_OF→ Northstar Group
+- Taylor Chen —CEO_OF→ MarketHub
 
 The assistant retrieves the relationship path from Neo4j, supporting passages from ChromaDB, fuses the evidence and generates a grounded answer.
 
