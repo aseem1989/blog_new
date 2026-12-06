@@ -2,12 +2,12 @@
 
 ## 1. The multi-hop question problem
 
-Consider this question: "Who is the CEO of the e-commerce subsidiary of the company founded by Arvind Mehta?"
+Consider this question: "Who is the CEO of the e-commerce subsidiary of the company founded by Morgan Reed?"
 
 The answer depends on a chain of facts:
-1. Arvind Mehta founded Xpark India.
-2. ShopFlow is a subsidiary of Xpark India.
-3. Rahul Kumar is CEO of ShopFlow.
+1. Morgan Reed founded Northstar Group.
+2. MarketHub is a subsidiary of Northstar Group.
+3. Taylor Chen is CEO of MarketHub.
 
 A conventional vector retriever embeds the question and retrieves text chunks with similar semantic representations. It may retrieve the founder passage, the subsidiary passage or the CEO passage. But the vector index does not inherently encode the complete directed path.
 
@@ -23,11 +23,11 @@ A knowledge graph represents:
 
 For example:
 
-`(Arvind Mehta:Person)-[:FOUNDED]->(Xpark India:Company)`
+`(Morgan Reed:Person)-[:FOUNDED]->(Northstar Group:Company)`
 
-`(ShopFlow:Company)-[:SUBSIDIARY_OF]->(Xpark India:Company)`
+`(MarketHub:Company)-[:SUBSIDIARY_OF]->(Northstar Group:Company)`
 
-`(Rahul Kumar:Person)-[:CEO_OF]->(ShopFlow:Company)`
+`(Taylor Chen:Person)-[:CEO_OF]->(MarketHub:Company)`
 
 The edge direction and relation type are semantically meaningful. A graph is not merely a collection of co-occurring names.
 
